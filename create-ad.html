@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Subir Anuncio - Wallapop</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <h1>Wallapop KeepCoding</h1>
+        <nav>
+            <a href="index.html" class="link-secondary">← Volver al listado</a>
+        </nav>
+    </header>
+
+    <main style="max-width: 600px; margin: 40px auto; padding: 0 20px;">
+        <form id="create-ad-form" class="form-container">
+            <h2 style="margin-bottom: 25px; text-align: center;">Sube tu producto o servicio</h2>
+            
+            <div class="form-group">
+                <label for="nombre">Nombre del producto:</label>
+                <input type="text" id="nombre" required placeholder="Ej. Bicicleta de carretera, iPhone 13...">
+            </div>
+
+            <div class="form-group">
+                <label for="precio">Precio (€):</label>
+                <input type="number" id="precio" step="0.01" required placeholder="Ej. 150">
+            </div>
+
+            <div class="form-group">
+                <label for="venta">¿Qué deseas hacer?</label>
+                <select id="venta">
+                    <option value="true">Lo vendo (Venta)</option>
+                    <option value="false">Lo busco (Compra)</option>
+                </select>
+            </div>
+            
+            <div class="form-group">
+                <label for="descripcion">Descripción detallada:</label>
+                <textarea id="descripcion" rows="5" required placeholder="Describe el estado de tu producto, taras, si haces envíos..."></textarea>
+            </div>
+
+            <button type="submit" class="btn-primary" style="width: 100%; padding: 14px; margin-top: 10px; font-size: 16px;">
+                Publicar Anuncio
+            </button>
+        </form>
+
+        <div id="loader" style="display: none;">Guardando tu anuncio en el servidor...</div>
+        <div id="error-message" style="display: none;"></div>
+    </main>
+
+    <script type="module" src="js/createAd.js"></script>
+</body>
+</html>
